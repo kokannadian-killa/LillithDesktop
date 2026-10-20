@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Lillith",
+      "hasCanvas": false,
+      "bodyTextLen": 529,
+      "bodyTextHash": "0f60aa2e68e0cf19502ddbc6a99342399fe73cee0cc6737e38dc5b6157f9a276",
+      "bodyTextPrefix": "Konsole — fastfetch lillith@garuda-preview OS Garuda theme, loca",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Lillith",
+      "hasCanvas": false,
+      "bodyTextLen": 264,
+      "bodyTextHash": "d57b82c8f68b262ae2859e24b11d934e71c6e91d6a7d3bc56aa8cde4660d778e",
+      "bodyTextPrefix": "Drag me. Click me. I bite windows, not people. Lillith Local · G",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
